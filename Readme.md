@@ -9,3 +9,4 @@ hello how are you
 
 # details
 name: sreedarshgit
+course:python full stack
